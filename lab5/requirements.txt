@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+psycopg2-binary
+selenium
+webdriver-manager
+selenium-stealth

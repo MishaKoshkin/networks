@@ -1,0 +1,11 @@
+domen,ip,RTT,maxTTL,loss
+grok.com,8.47.69.0,79,56,0
+deepsik.com,91.195.241.232,121,45,0
+chatgpt.com,8.47.69.0,79,56,0
+google.com,74.125.131.102,66,109,0
+yandex.com,77.88.55.88,51,55,0
+claude.com,160.79.104.10,78,56,0
+youtube.com,209.85.233.136,65,109,0
+microsoft.com,13.107.226.44,—,—,100
+gmail.com,64.233.164.83,64,109,0
+xbox.com,20.236.44.162,216,109,0
